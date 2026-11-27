@@ -1,0 +1,6 @@
+id,product,category,quantity,price,status
+1,Laptop,Electronics,1,1200.00,completed
+2,Wireless Mouse,Accessories,2,35.50,completed
+3,Mechanical Keyboard,Accessories,1,110.00,completed
+4,Monitor 27,Electronics,1,320.00,pending
+5,USB-C Hub,Accessories,3,45.00,cancelled
